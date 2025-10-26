@@ -1,0 +1,37 @@
+//17.Explica cómo se definen las clases y métodos en el lenguaje que elegiste.
+// R/ Las clases se crean usando la palabra class
+//  Los atributos y métodos van dentro de las llaves { }
+//  Para crear objetos se usa new
+//  El método main es el que ejecuta el programa
+//  Cuando una clase hereda de otra se usa extends
+//  Para sobrescribir un método del padre se usa @Override
+ en  mi proyecto es: 
+ class Suma extends Operacion {
+    @Override
+    public double calcular() {
+        return num1 + num2;
+    }
+}
+//  La clase Operacion es la base
+//  Suma y Resta toman sus atributos y métodos, pero cambian el resultado del cálculo
+
+
+///18.Muestra cómo aplicaste herencia y polimorfismo en tu programa.
+
+//  R/ Herencia
+//  Las clases Suma y Resta heredan de Operacion:
+en  mi proyecto es: 
+class Suma extends Operacion
+class Resta extends Operacion
+Eso significa que ya tienen num1, num2 y el método calcular()
+Solo cambian lo que necesitan.
+
+//   Polimorfismo
+//   Se usa una misma función para distintos tipos de operaciones:
+en  mi proyecto es: 
+public static void hacerCalcular(Operacion op) {
+    System.out.println(op.calcular());
+}
+//  Cuando enviamos Suma calcula suma
+//  Cuando enviamos Resta calcula resta
+//  Una sola función, diferentes comportamientos según el objeto

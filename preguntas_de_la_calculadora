@@ -1,0 +1,17 @@
+#1.¿Qué clases identificas en el problema?
+# R/En el programa solo hay una clase que es :
+# Clase:Calculadora
+
+
+#2.¿Qué atributos y métodos tendría cada clase?
+# La clase Calculadora no tiene atributos porque no guarda datos dentro de sí misma; los números se envían a la función cuando se hace la operación.
+# Sus métodos son los siguientes:
+# sumar(self, a, b): suma dos números.
+# restar(self, a, b): resta dos números.
+# multiplicar(self, a, b): multiplica dos números.
+# dividir(self, a, b): divide dos números, verificando que el divisor no sea cero.
+
+
+#3.¿Qué relaciones existen entre ellas?
+#Solo hay una clase, pero en el programa principal se crea un objeto de la clase Calculadora para poder usar sus funciones.
+#Por eso, la relación que existe es de instancia entre el programa principal y la clase Calculadora.
